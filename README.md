@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CODELENS — Next-Generation Interactive Code Visualization Platform
 
 > **UNDERSTAND. DEBUG. OPTIMIZE. PREDICT.**  
@@ -130,3 +131,7 @@ node terminal-bridge\test_pty_e2e.mjs
 - **Bug Journey & Benchmark Sandbox on Windows Hosts without Docker:** When Docker is not installed/running (`SANDBOX_MODE=auto`), Bug Journey and Performance Intelligence fall back to `restricted_subprocess` (isolated temp workspace, clean environment without API keys, AST safety blocklist, and strict wall-clock timeouts) rather than OS container cgroups. Set `SANDBOX_MODE=disabled` to block Bug Journey / Benchmark execution.
 - **Java Tracing Scope:** Java files support full static AST analysis, Smart Fix semicolon detection, and `javac`/`java` compile-and-run checks when JDK is installed, but do not produce line-by-line JVM bytecode step traces like Python's `sys.settrace`.
 - **Static Call Resolution:** Change Ripple and call graphs are derived from static AST resolution and indicate *potential* impact rather than guaranteed runtime execution paths.
+=======
+# CODELENS
+AI-powered Code Exploration and Visualization Platform
+>>>>>>> 70c3c27bce313337aec521154bfe9b69cda89759
