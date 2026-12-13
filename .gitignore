@@ -1,0 +1,30 @@
+# Python / Backend
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+.pytest_cache/
+backend/data/
+*.db
+*.sqlite3
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+.vite/
+terminal-bridge/.bridge-session.json
+frontend/.vite-origin.json
+
+# Environment & IDE
+.env
+.vscode/
+.idea/
+*.log
+# Local backup - do not upload
+CODELENS_LINKED_BACKUP_20261211_202207/
+# Local backups and development reports
+*.backup
+path_usage_report.txt
+frontend/test.py
